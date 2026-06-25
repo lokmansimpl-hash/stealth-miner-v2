@@ -1,0 +1,1 @@
+# stealth-miner-v2
