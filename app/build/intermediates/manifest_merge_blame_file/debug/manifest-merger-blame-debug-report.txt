@@ -1,0 +1,100 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.stealthminer"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+8-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="34" />
+9-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+11-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:4:5-77
+11-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:4:22-74
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:5:5-67
+12-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:5:22-64
+13    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+13-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:6:5-81
+13-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:6:22-78
+14
+15    <permission
+15-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ec4f76f6c0c02de8ba18086e7bd9baf5/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.stealthminer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ec4f76f6c0c02de8ba18086e7bd9baf5/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ec4f76f6c0c02de8ba18086e7bd9baf5/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.stealthminer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ec4f76f6c0c02de8ba18086e7bd9baf5/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ec4f76f6c0c02de8ba18086e7bd9baf5/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:8:5-29:19
+22        android:allowBackup="true"
+22-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:9:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ec4f76f6c0c02de8ba18086e7bd9baf5/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:label="System Update"
+26-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:10:9-38
+27        android:theme="@android:style/Theme.NoDisplay" >
+27-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:11:9-55
+28        <activity
+28-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:13:9-22:20
+29            android:name="com.example.stealthminer.MainActivity"
+29-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:14:13-41
+30            android:excludeFromRecents="true"
+30-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:16:13-46
+31            android:exported="true"
+31-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:15:13-36
+32            android:noHistory="true" >
+32-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:17:13-37
+33            <intent-filter>
+33-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:18:13-21:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:19:17-69
+34-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:19:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:20:17-77
+36-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:20:27-74
+37            </intent-filter>
+38        </activity>
+39
+40        <service
+40-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:24:9-27:56
+41            android:name="com.example.stealthminer.MiningService"
+41-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:25:13-42
+42            android:exported="false"
+42-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:26:13-37
+43            android:foregroundServiceType="dataSync" />
+43-->/data/data/com.termux/files/home/StealthMiner/app/src/main/AndroidManifest.xml:27:13-53
+44
+45        <provider
+45-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/27ea2d1fe40306b6a6ebc7514e2ae640/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+46            android:name="androidx.startup.InitializationProvider"
+46-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/27ea2d1fe40306b6a6ebc7514e2ae640/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+47            android:authorities="com.example.stealthminer.androidx-startup"
+47-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/27ea2d1fe40306b6a6ebc7514e2ae640/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+48            android:exported="false" >
+48-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/27ea2d1fe40306b6a6ebc7514e2ae640/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+49            <meta-data
+49-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/27ea2d1fe40306b6a6ebc7514e2ae640/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+50                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+50-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/27ea2d1fe40306b6a6ebc7514e2ae640/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+51                android:value="androidx.startup" />
+51-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/27ea2d1fe40306b6a6ebc7514e2ae640/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+52            <meta-data
+52-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/1d1173f99a1313055c26367e9296308a/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+53                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+53-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/1d1173f99a1313055c26367e9296308a/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+54                android:value="androidx.startup" />
+54-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/1d1173f99a1313055c26367e9296308a/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+55        </provider>
+56    </application>
+57
+58</manifest>
